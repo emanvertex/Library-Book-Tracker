@@ -1,0 +1,7 @@
+// Notes wala sab se chhota layout (agar icons/js-tabs mein dikkat aaye).
+// Is content ko (tabs)/_layout.tsx mein paste karo.
+import { Tabs } from 'expo-router';
+
+export default function TabLayout() {
+  return <Tabs />;
+}
